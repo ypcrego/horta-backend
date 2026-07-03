@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "skills": {
+    "300-frameworks-spring-boot-create-project": {
+      "source": "jabrena/cursor-rules-java",
+      "sourceType": "github",
+      "skillPath": "skills/300-frameworks-spring-boot-create-project/SKILL.md",
+      "computedHash": "741161542b8c4a6e091eb162cdd8d87d72a480a5128ba5d43098ad4b43c33176"
+    },
+    "301-frameworks-spring-boot-core": {
+      "source": "jabrena/cursor-rules-java",
+      "sourceType": "github",
+      "skillPath": "skills/301-frameworks-spring-boot-core/SKILL.md",
+      "computedHash": "77d04fbb3d999eba939e2ae0f82cd75e901b2f5fc87333a41ecd74356beec4c9"
+    },
+    "302-frameworks-spring-boot-rest": {
+      "source": "jabrena/cursor-rules-java",
+      "sourceType": "github",
+      "skillPath": "skills/302-frameworks-spring-boot-rest/SKILL.md",
+      "computedHash": "97819b8d1af2b4ae03cf8ede35468ac10493e9b5b46350fb5170fb39e9b49835"
+    },
+    "303-frameworks-spring-boot-validation": {
+      "source": "jabrena/cursor-rules-java",
+      "sourceType": "github",
+      "skillPath": "skills/303-frameworks-spring-boot-validation/SKILL.md",
+      "computedHash": "1e94a2e075f3256e0a2db10a6c34b954665c97899a1c0574564c4fb56d076198"
+    },
+    "304-frameworks-spring-boot-security": {
+      "source": "jabrena/cursor-rules-java",
+      "sourceType": "github",
+      "skillPath": "skills/304-frameworks-spring-boot-security/SKILL.md",
+      "computedHash": "649e10ac71124aa034abf886d8e2bb7c9c33642f96d1c316931e8e16965def72"
+    },
+    "321-frameworks-spring-boot-testing-unit-tests": {
+      "source": "jabrena/cursor-rules-java",
+      "sourceType": "github",
+      "skillPath": "skills/321-frameworks-spring-boot-testing-unit-tests/SKILL.md",
+      "computedHash": "ef89b0a2341689aea81c91bb665b52ab396dee47a026bf2317da031af9ea1d79"
+    },
+    "322-frameworks-spring-boot-testing-integration-tests": {
+      "source": "jabrena/cursor-rules-java",
+      "sourceType": "github",
+      "skillPath": "skills/322-frameworks-spring-boot-testing-integration-tests/SKILL.md",
+      "computedHash": "c55a4e4bf0d246ca750c8d51465cbbfc772ece25c2886df118ae454d0de21236"
+    }
+  }
+}
